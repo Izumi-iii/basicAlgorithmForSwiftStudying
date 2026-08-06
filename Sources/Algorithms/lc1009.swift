@@ -13,7 +13,7 @@
  给你一个十进制数 N，请你返回其二进制表示的反码所对应的十进制整数。
  */
 
-class Solution {
+
     func bitwiseComplement(_ n: Int) -> Int {
         if n == 0 { return 1 }
         var mask = 1
@@ -23,4 +23,3 @@ class Solution {
         mask -= 1
         return n ^ mask
     }
-}

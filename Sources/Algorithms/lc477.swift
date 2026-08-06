@@ -11,7 +11,7 @@
  给你一个整数数组 nums，请你计算并返回 nums 中任意两个数之间 汉明距离的总和 。
  */
 
-class Solution {
+
     func totalHammingDistance(_ nums: [Int]) -> Int {
         var result = 0
         let count = nums.count
@@ -30,4 +30,4 @@ class Solution {
 
         return result
     }
-}
+
